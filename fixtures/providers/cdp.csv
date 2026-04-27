@@ -1,0 +1,5 @@
+ticker,reports_scope12,reports_scope3_any,reports_scope3_most_material,reduction_target,net_zero_target,net_zero_scope3_any,sbti_validated_or_credible,approved_sbti_net_zero,exec_rem_linked,exec_accountable,board_oversight,source_record_id
+ALFA,true,true,true,true,true,true,true,true,true,true,true,cdp-alfa
+BETA,true,false,false,false,false,false,false,false,false,false,false,cdp-beta
+GAMM,true,true,false,true,false,false,false,false,false,true,false,cdp-gamm
+FINA,true,true,true,true,true,true,false,false,true,false,true,cdp-fina

@@ -1,0 +1,78 @@
+gics_sub_industry,category_number,category_name
+Food Distributors,1,Purchased goods and services
+Food Retail,1,Purchased goods and services
+Agricultural Products & Services,1,Purchased goods and services
+Packaged Foods & Meats,1,Purchased goods and services
+Tobacco,1,Purchased goods and services
+Commodity Chemicals,1,Purchased goods and services
+Diversified Chemicals,1,Purchased goods and services
+Fertilizers & Agricultural Chemicals,1,Purchased goods and services
+Industrial Gases,1,Purchased goods and services
+Specialty Chemicals,1,Purchased goods and services
+Copper,10,Processing of sold products
+Diversified Metals & Mining,10,Processing of sold products
+Automobile Manufacturers,11,Use of sold products
+Motorcycle Manufacturers,11,Use of sold products
+Aerospace & Defense,11,Use of sold products
+Agricultural & Farm Machinery,11,Use of sold products
+Oil & Gas Drilling,11,Use of sold products
+Oil & Gas Equipment & Services,11,Use of sold products
+Coal & Consumable Fuels,11,Use of sold products
+Integrated Oil & Gas,11,Use of sold products
+Oil & Gas Exploration & Production,11,Use of sold products
+Oil & Gas Refining & Marketing,11,Use of sold products
+Oil & Gas Storage & Transportation,11,Use of sold products
+Electric Utilities,11,Use of sold products
+Gas Utilities,11,Use of sold products
+Independent Power Producers & Energy Traders,11,Use of sold products
+Multi-Utilities,11,Use of sold products
+Construction Materials,1,Purchased goods and services
+Paper Products,1,Purchased goods and services
+Forest Products,1,Purchased goods and services
+Aluminium,10,Processing of sold products
+Gold,10,Processing of sold products
+Precious Metals & Minerals,10,Processing of sold products
+Silver,10,Processing of sold products
+Construction & Engineering,11,Use of sold products
+Electrical Components & Equipment,11,Use of sold products
+Heavy Electrical Equipment,11,Use of sold products
+Industrial Conglomerates,11,Use of sold products
+Construction Machinery & Heavy Transportation Equipment,11,Use of sold products
+Industrial Machinery & Supplies & Components,11,Use of sold products
+Real Estate Operating Companies,13,Downstream leased assets
+Diversified Banks,15,Investments
+Regional Banks,15,Investments
+Life & Health Insurance,15,Investments
+Property & Casualty Insurance,15,Investments
+Consumer Finance,15,Investments
+Diversified REITs,15,Investments
+Health Care REITs,15,Investments
+Hotel & Resort REITs,15,Investments
+Industrial REITs,15,Investments
+Office REITs,15,Investments
+Multi-Family Residential REITs,15,Investments
+Single-Family Residential REITs,15,Investments
+Retail REITs,15,Investments
+Data Center REITs,15,Investments
+Other Specialized REITs,15,Investments
+Self-Storage REITs,15,Investments
+Telecom Tower REITs,15,Investments
+Timber REITs,15,Investments
+Asset Management & Custody Banks,15,Investments
+Diversified Capital Markets,15,Investments
+Financial Exchanges & Data,15,Investments
+Investment Banking & Brokerage,15,Investments
+Commercial & Residential Mortgage Finance,15,Investments
+Diversified Financial Services,15,Investments
+Multi-Sector Holdings,15,Investments
+Specialized Finance,15,Investments
+Reinsurance,15,Investments
+Mortgage REITs,15,Investments
+Multi-Line Insurance,15,Investments
+Real Estate Development,15,Investments
+Air Freight & Logistics,2,Upstream transportation and distribution
+Cargo Ground Transportation,2,Upstream transportation and distribution
+Passenger Ground Transportation,2,Upstream transportation and distribution
+Rail Transportation,2,Upstream transportation and distribution
+Marine Transportation,2,Upstream transportation and distribution
+Passenger Airlines,2,Upstream transportation and distribution

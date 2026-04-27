@@ -1,0 +1,3 @@
+ticker,in_quality_dataset,reduction_target,sbti_validated_or_credible,exec_rem_linked,exec_accountable,board_oversight,source_record_id
+DELT,true,true,false,true,true,false,iss-q-delt
+EPSI,true,false,false,false,false,false,iss-q-epsi

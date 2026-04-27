@@ -1,0 +1,1 @@
+"""Climate rating tests."""

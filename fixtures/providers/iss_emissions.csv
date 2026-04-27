@@ -1,0 +1,6 @@
+ticker,in_emissions_dataset,accepted_scope12,accepted_scope3,reports_scope3_any,reports_scope3_most_material,emissions_alignment_1_5c,source_record_id
+ALFA,true,true,true,true,true,false,iss-em-alfa
+DELT,true,true,true,true,true,false,iss-em-delt
+EPSI,true,false,false,false,false,false,iss-em-epsi
+FINA,true,true,true,true,true,false,iss-em-fina
+MISS,true,true,true,true,true,false,iss-em-miss

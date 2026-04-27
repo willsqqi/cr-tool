@@ -1,0 +1,3 @@
+ticker,net_zero_target,net_zero_scope3_any,source_record_id
+DELT,true,true,nzt-delt
+MISS,false,false,nzt-miss

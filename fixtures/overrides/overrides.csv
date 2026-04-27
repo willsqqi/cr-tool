@@ -1,0 +1,2 @@
+issuer_id,effective_date,override_rating,reason,evidence,reviewer,approved_at,expires_at,active_flag
+ISSR2,2024-09-10,Integration,Override after reviewing supplementary transition plan,override-note-001,reviewer.one,2024-09-11,,true

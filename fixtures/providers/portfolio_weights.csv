@@ -1,0 +1,8 @@
+as_of_date,portfolio_id,portfolio_name,ticker,weight
+2024-09-10,PORT1,Sample Portfolio,ALFA,0.20
+2024-09-10,PORT1,Sample Portfolio,BETA,0.10
+2024-09-10,PORT1,Sample Portfolio,GAMM,0.15
+2024-09-10,PORT1,Sample Portfolio,DELT,0.18
+2024-09-10,PORT1,Sample Portfolio,EPSI,0.12
+2024-09-10,PORT1,Sample Portfolio,FINA,0.20
+2024-09-10,PORT1,Sample Portfolio,MISS,0.05

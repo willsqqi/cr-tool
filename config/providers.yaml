@@ -1,0 +1,51 @@
+providers:
+  internal_ticker_universe:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/internal_ticker_universe.csv
+    api_fixture_path: fixtures/providers/internal_ticker_universe.csv
+  portfolio_weights:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/portfolio_weights.csv
+    api_fixture_path: fixtures/providers/portfolio_weights.csv
+  benchmark_weights:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/benchmark_weights.csv
+    api_fixture_path: fixtures/providers/benchmark_weights.csv
+  cdp:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/cdp.csv
+    api_fixture_path: fixtures/providers/cdp.csv
+  iss_emissions:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/iss_emissions.csv
+    api_fixture_path: fixtures/providers/iss_emissions.csv
+  iss_quality:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/iss_quality.csv
+    api_fixture_path: fixtures/providers/iss_quality.csv
+  net_zero_tracker:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/net_zero_tracker.csv
+    api_fixture_path: fixtures/providers/net_zero_tracker.csv
+  v2_ratings:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/v2_ratings.csv
+    api_fixture_path: fixtures/providers/v2_ratings.csv
+  engagement_evidence:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/providers/engagement_evidence.csv
+    api_fixture_path: fixtures/providers/engagement_evidence.csv
+  overrides:
+    mode: file_drop
+    format: csv
+    file_drop_path: fixtures/overrides/overrides.csv
+    api_fixture_path: fixtures/overrides/overrides.csv

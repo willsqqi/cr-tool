@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "climate-rating-v2"
+version = "0.1.0"
+description = "End-to-end climate rating V2 pipeline."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "pandas>=2.1.0",
+  "PyYAML>=6.0.0",
+  "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+spark = [
+  "pyspark>=3.5.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

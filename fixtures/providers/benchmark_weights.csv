@@ -1,0 +1,8 @@
+as_of_date,benchmark_id,benchmark_name,ticker,weight
+2024-09-10,BMK1,Sample Benchmark,ALFA,0.18
+2024-09-10,BMK1,Sample Benchmark,BETA,0.12
+2024-09-10,BMK1,Sample Benchmark,GAMM,0.14
+2024-09-10,BMK1,Sample Benchmark,DELT,0.16
+2024-09-10,BMK1,Sample Benchmark,EPSI,0.15
+2024-09-10,BMK1,Sample Benchmark,FINA,0.17
+2024-09-10,BMK1,Sample Benchmark,MISS,0.08

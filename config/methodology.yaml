@@ -1,0 +1,25 @@
+rating_order:
+  - "Not disclosed"
+  - "Disclosure"
+  - "Integration"
+  - "Management"
+  - "Transitioning to a Net Zero pathway"
+v2_management_threshold:
+  value: 50.0
+  confirmed: false
+  note: "Placeholder threshold until methodology owner confirms the production value."
+auto_top_bucket_on_approved_sbti_net_zero: true
+scope3_target_rule: "some_scope3_sufficient_when_category_detail_is_unavailable"
+provider_hierarchy:
+  default:
+    - cdp
+    - iss_emissions
+    - iss_quality
+    - net_zero_tracker
+    - v2_ratings
+  transitioning_bucket:
+    - cdp
+    - iss_emissions
+    - net_zero_tracker
+    - v2_ratings
+    - engagement_evidence

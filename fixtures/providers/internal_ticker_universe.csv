@@ -1,0 +1,8 @@
+issuer_id,ticker,issuer_name,gics_sector,gics_industry_group,gics_industry,gics_sub_industry,country,isin,active_flag
+ISSR1,ALFA,Sample Operations One,Energy,Energy,Oil Gas & Consumable Fuels,Integrated Oil & Gas,UK,GB00ALFA0001,true
+ISSR2,BETA,Sample Services Two,Information Technology,Software & Services,Software,Software,USA,US00BETA0002,true
+ISSR3,GAMM,Sample Consumer Three,Consumer Staples,Food Beverage & Tobacco,Food Products,Food Distributors,France,FR00GAMM0003,true
+ISSR4,DELT,Sample Finance Four,Financials,Financial Services,Consumer Finance,Specialized Finance,USA,US00DELT0004,true
+ISSR5,EPSI,Sample Materials Five,Materials,Materials,Chemicals,Commodity Chemicals,Germany,DE00EPSI0005,true
+ISSR6,FINA,Sample Bank Six,Financials,Banks,Banks,Diversified Banks,Netherlands,NL00FINA0006,true
+ISSR7,MISS,Sample Utility Seven,Utilities,Utilities,Utilities,Gas Utilities,Canada,CA00MISS0007,true
